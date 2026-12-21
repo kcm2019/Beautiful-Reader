@@ -1,0 +1,71 @@
+{
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "orion-beautiful-reader@local",
+      "strict_min_version": "79.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "all_frames": false,
+      "js": [
+        "wallbreaker.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "all_frames": false,
+      "js": [
+        "reader-core.js",
+        "reader.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "description": "A calm, themed reader view for Firefox and Orion with built-in Focus Guard, per-site typography, multi-page stitching, highlights, and a save-for-later library.",
+  "icons": {
+    "48": "icons/icon48.png",
+    "96": "icons/icon96.png"
+  },
+  "manifest_version": 2,
+  "name": "Beautiful Reader",
+  "permissions": [
+    "storage",
+    "<all_urls>",
+    "tabs",
+    "webRequest",
+    "webRequestBlocking",
+    "unlimitedStorage"
+  ],
+  "version": "1.21.9",
+  "browser_action": {
+    "default_title": "Beautiful Reader",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "96": "icons/icon96.png"
+    }
+  },
+  "background": {
+    "scripts": [
+      "update-check.js",
+      "br-background.js"
+    ],
+    "persistent": false
+  },
+  "web_accessible_resources": [
+    "br-page-hook.js",
+    "popup.html"
+  ]
+}

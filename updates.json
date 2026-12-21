@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "orion-beautiful-reader@local": {
+      "updates": [
+        {
+          "version": "1.21.9",
+          "update_link": "https://muse.ai/files/665768643292256/2988163068208569/po6lumd78bmces6bu8lrljry/beautiful-reader-1.21.9.xpi"
+        }
+      ]
+    }
+  }
+}
